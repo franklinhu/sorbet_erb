@@ -126,6 +126,7 @@ GEM
     marcel (1.2.1)
     method_source (1.1.0)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.0.4)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -140,6 +141,9 @@ GEM
       net-protocol
     netrc (0.11.0)
     nio4r (2.7.1)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
@@ -284,7 +288,7 @@ GEM
     websocket-driver (0.8.2)
       base64
       websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.1.5)
+    websocket-extensions (0.2.0)
     yard (0.9.44)
     yard-sorbet (0.8.1)
       sorbet-runtime (>= 0.5)
