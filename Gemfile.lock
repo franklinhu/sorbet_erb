@@ -167,7 +167,7 @@ GEM
       date
       stringio
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
@@ -285,10 +285,10 @@ GEM
       activesupport (>= 7.1.0)
       concurrent-ruby (~> 1)
     webrick (1.8.2)
-    websocket-driver (0.8.2)
+    websocket-driver (0.9.1)
       base64
-      websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.2.0)
+      websocket-extensions (>= 0.2.0)
+    websocket-extensions (0.3.0)
     yard (0.9.44)
     yard-sorbet (0.8.1)
       sorbet-runtime (>= 0.5)
